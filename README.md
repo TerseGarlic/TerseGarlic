@@ -2,7 +2,7 @@
 
 ## About Me
 
-I am a System Analyst, U.S. Army veteran, and graduate Computer Science student at Old Dominion University.
+I am a Systems Analyst, U.S. Army veteran, and graduate Computer Science student at Old Dominion University.
 
 My interests include database management, software engineering, artificial intelligence, automation, and backend development. I enjoy developing practical applications that solve real-world problems, improve efficiency, and simplify complex processes.
 
